@@ -10,7 +10,9 @@
   &nbsp; · &nbsp;
   <a href="./CHANGELOG.md"><img src="./assets/icons/history.svg" width="16" alt=""> Development log</a>
   &nbsp; · &nbsp;
-  <a href="https://github.com/sponsors/ygorxwzs-ui"><img src="./assets/icons/heart.svg" width="16" alt=""> Sponsor</a>
+  <a href="https://github.com/sponsors/ygorxwzs-ui"><img src="./assets/icons/heart.svg" width="16" alt=""> GitHub Sponsors</a>
+  &nbsp; · &nbsp;
+  <a href="https://buymeacoffee.com/ygorxwzs0">Buy Me a Coffee</a>
 </p>
 
 <p align="center">
@@ -84,7 +86,7 @@ Este repositório reúne a apresentação e o [histórico de desenvolvimento](./
 <p align="center">
   <a href="https://github.com/ygorxwzs-ui/Crimtane-Preview/stargazers"><img src="./assets/icons/star.svg" width="17" alt=""> Star Crimtane</a>
   &nbsp; · &nbsp;
-  <a href="https://github.com/sponsors/ygorxwzs-ui"><img src="./assets/icons/heart.svg" width="17" alt=""> Apoie o projeto</a>
+  <img src="./assets/icons/heart.svg" width="17" alt=""> Apoie pelo <a href="https://github.com/sponsors/ygorxwzs-ui">GitHub Sponsors</a> ou pelo <a href="https://buymeacoffee.com/ygorxwzs0">Buy Me a Coffee</a>
   &nbsp; · &nbsp;
   <a href="#crimtane">Back to top</a>
 </p>
