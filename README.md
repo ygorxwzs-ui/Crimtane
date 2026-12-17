@@ -13,14 +13,14 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ygorxwzs-ui/Crimtane-Preview/stargazers"><img src="https://img.shields.io/github/stars/ygorxwzs-ui/Crimtane-Preview?style=flat&amp;label=Stars&amp;color=b7133d" alt="GitHub stars"></a>
-  <a href="https://github.com/ygorxwzs-ui/Crimtane-Preview/watchers"><img src="https://img.shields.io/github/watchers/ygorxwzs-ui/Crimtane-Preview?style=flat&amp;label=Watchers&amp;color=b7133d" alt="GitHub watchers"></a>
+  <a href="https://github.com/ygorxwzs-ui/Crimtane/stargazers"><img src="https://img.shields.io/github/stars/ygorxwzs-ui/Crimtane?style=flat&amp;label=Stars&amp;color=b7133d" alt="GitHub stars"></a>
+  <a href="https://github.com/ygorxwzs-ui/Crimtane/watchers"><img src="https://img.shields.io/github/watchers/ygorxwzs-ui/Crimtane?style=flat&amp;label=Watchers&amp;color=b7133d" alt="GitHub watchers"></a>
   <a href="#readme-views"><img src="https://komarev.com/ghpvc/?username=ygorxwzs-ui-crimtane-preview&amp;label=README+views&amp;color=b7133d&amp;style=flat" alt="Approximate README views"></a>
 </p>
 
 <p align="center">
   <a href="./assets/crimtane-windows.png"><img src="./assets/crimtane-preview.png" width="100%" alt="Crimtane on Windows with the project sidebar, a new conversation and the Build and Plan controls"></a>
-  <br><sub><a href="https://github.com/ygorxwzs-ui/Crimtane-Preview/releases/tag/v0.5.0-beta">v0.5.0-beta · Public Preview</a> · Built in Rust by <a href="https://github.com/ygorxwzs-ui">Ygor Barbosa</a> · <a href="./assets/crimtane-windows.png">Full screenshot</a></sub>
+  <br><sub><a href="https://github.com/ygorxwzs-ui/Crimtane/releases/tag/v0.5.0-beta">v0.5.0-beta · Public Preview</a> · Built in Rust by <a href="https://github.com/ygorxwzs-ui">Ygor Barbosa</a> · <a href="./assets/crimtane-windows.png">Full screenshot</a></sub>
 </p>
 
 ## From a failing test to a commit

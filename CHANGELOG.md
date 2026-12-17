@@ -165,7 +165,7 @@ Reconstrução a partir de notas, testes e capturas de 15 e 16 de dezembro de 20
 
 </details>
 
-## 08 · [v0.5.0-beta](https://github.com/ygorxwzs-ui/Crimtane-Preview/releases/tag/v0.5.0-beta) · Public Preview / Prévia pública
+## 08 · [v0.5.0-beta](https://github.com/ygorxwzs-ui/Crimtane/releases/tag/v0.5.0-beta) · Public Preview / Prévia pública
 
 The current prototype now carries the version **0.5.0-beta**. This first public preview documents the features above. The tag points to the presentation repository only. No Windows build or application source is included.
 
