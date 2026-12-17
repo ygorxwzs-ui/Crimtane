@@ -20,7 +20,7 @@
 
 <p align="center">
   <a href="./assets/crimtane-windows.png"><img src="./assets/crimtane-preview.png" width="100%" alt="Crimtane on Windows with the project sidebar, a new conversation and the Build and Plan controls"></a>
-  <br><sub>Working prototype · Built in Rust by <a href="https://github.com/ygorxwzs-ui">Ygor Barbosa</a> · <a href="./assets/crimtane-windows.png">Full screenshot</a></sub>
+  <br><sub><a href="https://github.com/ygorxwzs-ui/Crimtane-Preview/releases/tag/v0.5.0-beta">v0.5.0-beta · Public Preview</a> · Built in Rust by <a href="https://github.com/ygorxwzs-ui">Ygor Barbosa</a> · <a href="./assets/crimtane-windows.png">Full screenshot</a></sub>
 </p>
 
 ## From a failing test to a commit
@@ -51,9 +51,9 @@ Use Git and PowerShell manually without an AI account. PowerShell runs with your
 
 ## Release and development
 
-A **free Windows release** is planned. The prototype is still in testing, with no public download yet. This repository hosts the preview and [development log](./CHANGELOG.md). The application source is private.
+**v0.5.0-beta is a preview of the prototype.** The Windows app is still in testing. GitHub’s ZIP and TAR archives contain only the presentation and [development log](./CHANGELOG.md), not the application or its source code.
 
-For release notifications, choose **Watch → Custom → Releases** on this repository.
+A free Windows release is planned. Choose **Watch → Custom → Releases** to follow updates.
 
 <a name="readme-views"></a>
 <sub>README views are approximate. The counter tracks image requests across both languages, including repeat visits. It can’t exclude the author.</sub>

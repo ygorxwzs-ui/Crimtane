@@ -20,7 +20,7 @@
 
 <p align="center">
   <a href="./assets/crimtane-windows.png"><img src="./assets/crimtane-preview.png" width="100%" alt="Crimtane no Windows com a barra lateral de projetos, uma nova conversa e os controles Build e Plan"></a>
-  <br><sub>Protótipo funcional · Desenvolvido em Rust por <a href="https://github.com/ygorxwzs-ui">Ygor Barbosa</a> · <a href="./assets/crimtane-windows.png">Ver captura original</a></sub>
+  <br><sub><a href="https://github.com/ygorxwzs-ui/Crimtane-Preview/releases/tag/v0.5.0-beta">v0.5.0-beta · Prévia pública</a> · Desenvolvido em Rust por <a href="https://github.com/ygorxwzs-ui">Ygor Barbosa</a> · <a href="./assets/crimtane-windows.png">Ver captura original</a></sub>
 </p>
 
 ## Da falha no teste ao commit
@@ -51,9 +51,9 @@ Você pode usar Git e PowerShell manualmente sem uma conta de IA. O PowerShell u
 
 ## Lançamento e desenvolvimento
 
-A previsão é lançar o aplicativo **gratuitamente para Windows**. O protótipo está em testes e ainda não há download público. Este repositório reúne a apresentação e o [histórico de desenvolvimento](./CHANGELOG.md). O código-fonte do aplicativo é privado.
+**A v0.5.0-beta é uma prévia do protótipo.** O aplicativo para Windows ainda está em testes. Os arquivos ZIP e TAR do GitHub contêm apenas a apresentação e o [histórico de desenvolvimento](./CHANGELOG.md), sem o aplicativo ou seu código-fonte.
 
-Para receber avisos de lançamento, selecione **Watch → Custom → Releases** neste repositório.
+O lançamento para Windows será gratuito. Para receber avisos, selecione **Watch → Custom → Releases**.
 
 <a name="visualizacoes"></a>
 <sub>O contador estima as visualizações pela quantidade de vezes que a imagem do selo é carregada nos dois idiomas. Isso inclui recargas e pode incluir acessos do autor.</sub>

@@ -1,6 +1,6 @@
 # Development log · Histórico de desenvolvimento
 
-[Crimtane](README.md) · **0.1.0 → 0.2.0** · Windows
+[Crimtane](README.md) · **0.1.0 → 0.5.0-beta** · Windows
 
 Reconstructed from development notes, test results and interface captures from 15–16 December 2026. These are milestones, not original commits or public releases. The project was not under version control during this period.
 
@@ -164,3 +164,9 @@ Reconstrução a partir de notas, testes e capturas de 15 e 16 de dezembro de 20
 - Interface verificada em 1120 × 720 e 650 × 540. Suíte offline: 77 testes passaram, nenhum falhou e uma consulta opcional de rede foi ignorada.
 
 </details>
+
+## 08 · [v0.5.0-beta](https://github.com/ygorxwzs-ui/Crimtane-Preview/releases/tag/v0.5.0-beta) · Public Preview / Prévia pública
+
+The current prototype now carries the version **0.5.0-beta**. This first public preview documents the features above. The tag points to the presentation repository only. No Windows build or application source is included.
+
+O protótipo atual passa a usar a versão **0.5.0-beta**. Esta primeira prévia pública apresenta os recursos descritos acima. A tag aponta apenas para o repositório de apresentação, sem o executável para Windows nem o código-fonte do aplicativo.
