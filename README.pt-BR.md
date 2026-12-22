@@ -8,6 +8,21 @@
 </p>
 
 <p align="center">
+  <img src="./assets/icons/heart.svg" width="18" align="middle" alt=""> <strong>Apoie o Crimtane</strong>
+</p>
+
+<p align="center">
+  <a href="https://github.com/sponsors/ygorxwzs-ui"><img src="./assets/support/github-sponsors.svg" width="156" height="44" alt="GitHub Sponsors"></a> &nbsp;
+  <a href="https://buymeacoffee.com/ygorxwzs0"><img src="./assets/support/buy-me-a-coffee.svg" width="156" height="44" alt="Buy Me a Coffee"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/ygorxwzs-ui/Crimtane/stargazers"><img src="https://img.shields.io/github/stars/ygorxwzs-ui/Crimtane?style=flat&amp;label=Stars&amp;color=b7133d" alt="Estrelas no GitHub"></a>
+  <a href="https://github.com/ygorxwzs-ui/Crimtane/watchers"><img src="https://img.shields.io/github/watchers/ygorxwzs-ui/Crimtane?style=flat&amp;label=Watchers&amp;color=b7133d" alt="Pessoas que acompanham o repositório"></a>
+  <a href="#visualizacoes"><img src="https://komarev.com/ghpvc/?username=ygorxwzs-ui-crimtane-preview&amp;label=README+views&amp;color=b7133d&amp;style=flat" alt="Visualizações aproximadas do README"></a>
+</p>
+
+<p align="center">
   <strong>Do teste que falhou ao commit, na mesma janela do Windows.</strong><br>
   O Crimtane reúne um agente de IA, o PowerShell e o Git. Você escolhe o que enviar ao agente e revisa as mudanças antes de aplicá-las.
 </p>
@@ -62,19 +77,5 @@ O Crimtane é um aplicativo nativo para Windows desenvolvido em Rust por [Ygor B
 
 A [v0.5.0-beta](https://github.com/ygorxwzs-ui/Crimtane/releases/tag/v0.5.0-beta) documenta a primeira prévia pública. As capturas acima mostram uma versão de desenvolvimento mais recente. Os arquivos ZIP e TAR do GitHub contêm apenas a apresentação e o [histórico de desenvolvimento](./CHANGELOG.md). O código-fonte do aplicativo é privado.
 
-<p align="center">
-  <a href="https://github.com/ygorxwzs-ui/Crimtane/stargazers"><img src="https://img.shields.io/github/stars/ygorxwzs-ui/Crimtane?style=flat&amp;label=Stars&amp;color=b7133d" alt="Estrelas no GitHub"></a>
-  <a href="https://github.com/ygorxwzs-ui/Crimtane/watchers"><img src="https://img.shields.io/github/watchers/ygorxwzs-ui/Crimtane?style=flat&amp;label=Watchers&amp;color=b7133d" alt="Pessoas que acompanham o repositório"></a>
-  <a href="#visualizacoes"><img src="https://komarev.com/ghpvc/?username=ygorxwzs-ui-crimtane-preview&amp;label=README+views&amp;color=b7133d&amp;style=flat" alt="Visualizações aproximadas do README"></a>
-</p>
-
 <a name="visualizacoes"></a>
 <sub>O contador estima as visualizações pela quantidade de vezes que a imagem do selo é carregada nos dois idiomas. Isso inclui recargas e pode incluir acessos do autor.</sub>
-
----
-
-<p align="center">
-  <img src="./assets/icons/heart.svg" width="18" alt=""> <strong>Apoie o Crimtane</strong><br>
-  <a href="https://github.com/sponsors/ygorxwzs-ui">GitHub Sponsors</a> &nbsp; · &nbsp;
-  <a href="https://buymeacoffee.com/ygorxwzs0">Buy Me a Coffee</a>
-</p>
